@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #e8f5e9, #f1f8e9);
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #2e7d32, #43a047);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* NAV */
+nav {
+    background-color: #1b5e20;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    transition: transform 0.3s ease, letter-spacing 0.3s ease;
+}
+
+/* EFECTO HOVER MENÚ */
+nav a:hover {
+    transform: scale(1.2);
+    letter-spacing: 1px;
+}
+
+/* MAIN */
+main {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+/* TARJETAS */
+.card {
+    background-color: white;
+    width: 900px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.card h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.card li {
+    margin-bottom: 10px;
+}
+
+/* EFECTO SCROLL */
+.hidden {
+    opacity: 0;
+    transform: scale(0.9) translateY(40px);
+}
+
+.show {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+}
+
+/* VIDEO */
+.video iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
